@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0c0c">
+  <meta name="description" content="Running With Sole Athletics Club — our website is under construction.">
+  <title>Under Construction | Running With Sole Athletics Club</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0c0c0c;
+      --blue: #00b7ff;
+      --ice: #73e3ff;
+      --white: #ffffff;
+      --muted: #c7c7c7;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { min-height: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      overflow-x: hidden;
+      color: var(--white);
+      background:
+        linear-gradient(115deg, rgba(12, 12, 12, 0.94) 0%, rgba(12, 12, 12, 0.78) 56%, rgba(12, 12, 12, 0.94) 100%),
+        url("images/hero/hero-1.jpg") center / cover no-repeat;
+      font-family: "DM Sans", system-ui, sans-serif;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(90deg, transparent 49.8%, rgba(255,255,255,.055) 50%, transparent 50.2%),
+        repeating-linear-gradient(165deg, transparent 0 38px, rgba(255,255,255,.018) 39px 40px);
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      padding: 32px clamp(20px, 6vw, 72px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--white);
+      text-decoration: none;
+      text-transform: uppercase;
+      font-family: "Bebas Neue", "Arial Narrow", sans-serif;
+      font-size: clamp(18px, 2vw, 24px);
+      letter-spacing: .055em;
+    }
+
+    .brand img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: var(--white);
+      padding: 4px;
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+    }
+
+    .construction-card {
+      width: min(760px, 100%);
+      border-left: 6px solid var(--blue);
+      padding: clamp(24px, 5vw, 48px);
+      margin: 48px 0;
+      background: linear-gradient(90deg, rgba(12,12,12,.92), rgba(12,12,12,.58));
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      color: var(--ice);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 3px;
+      background: var(--blue);
+    }
+
+    h1 {
+      max-width: 680px;
+      margin: 0;
+      font-family: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+      font-size: clamp(64px, 11vw, 150px);
+      font-weight: 400;
+      line-height: .82;
+      letter-spacing: .015em;
+      text-transform: uppercase;
+    }
+
+    h1 span { color: var(--blue); }
+
+    .message {
+      max-width: 580px;
+      margin: 28px 0 0;
+      color: var(--muted);
+      font-size: clamp(16px, 2vw, 20px);
+      line-height: 1.7;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 28px;
+      padding: 10px 14px;
+      border: 1px solid rgba(115,227,255,.38);
+      border-radius: 999px;
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--blue);
+      box-shadow: 0 0 16px var(--blue);
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: rgba(255,255,255,.65);
+      font-size: 12px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    @keyframes pulse {
+      50% { opacity: .45; transform: scale(.75); }
+    }
+
+    @media (max-width: 600px) {
+      .page { padding: 20px; }
+      .brand img { width: 52px; height: 52px; }
+      .brand { font-size: 17px; }
+      .construction-card { border-left-width: 4px; }
+      footer { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .status-dot { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="brand" href="under-construction.html" aria-label="Running With Sole Athletics Club">
+        <img src="logo.jpg" alt="Running With Sole Athletics Club logo">
+        <span>Running With Sole<br>Athletics Club</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="construction-card" aria-labelledby="construction-title">
+        <p class="eyebrow">Website update</p>
+        <h1 id="construction-title">Under <span>Construction</span></h1>
+        <p class="message">We’re putting the finishing miles in. Our new website is on the way — every pace, one community.</p>
+        <div class="status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Building something for the club
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Running With Sole Athletics Club</span>
+      <span>Every pace. One community.</span>
+    </footer>
+  </div>
+</body>
+</html>
